@@ -163,3 +163,7 @@ ADMIN_PASSWORD="your-password-here"
 ## الترخيص
 
 جميع الحقوق محفوظة © عمران سميح نزال
+
+---
+
+**Case study:** https://engmohammad.com/work/imran-samih/
